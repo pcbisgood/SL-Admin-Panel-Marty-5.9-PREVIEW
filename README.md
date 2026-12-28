@@ -12,6 +12,7 @@
 
 ## Contents
 
+- [Small until you need it](#small-until-you-need-it)
 - [The first page](#the-first-page)
 - [Create items](#create-items)
 - [Mob spawner](#mob-spawner)
@@ -23,6 +24,12 @@
 - [Safe by design](#safe-by-design)
 - [Eight modules](#eight-modules)
 - [Status](#status)
+
+## Small until you need it
+
+The panel opens with the list of its tools and nothing else. Choose one and its list opens beside it. Choose an item, a creature or a player and its card opens too. The window is only as wide as what you are using, so you still see the game.
+
+![The list of the tools](images/list.jpg)
 
 ## The first page
 
