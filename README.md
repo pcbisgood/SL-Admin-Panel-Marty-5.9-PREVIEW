@@ -1,6 +1,6 @@
 # SL Admin Panel
 
-**One window for the whole staff.** Create items, call monsters, look after the pets, read any player, give roles: with the mouse, with pictures, and with a trace of everything.
+**One window for the whole staff.** Create items, call monsters, look after the pets, read any player, change the rates, catch the cheaters: with the mouse, with pictures, and with a trace of everything.
 
 **Shinsoo Lab** release for **Metin2 Marty 5.9**
 
@@ -8,7 +8,7 @@
 
 | Pages | Commands in the wiki | Languages | Restart to give a role |
 |:---:|:---:|:---:|:---:|
-| **8** | **177** | **3** | **none** |
+| **9** | **177** | **3** | **none** |
 
 ## Contents
 
@@ -21,8 +21,9 @@
 - [Player info](#player-info)
 - [Roles](#roles)
 - [Sets](#sets)
+- [Watchdogs](#watchdogs)
 - [Safe by design](#safe-by-design)
-- [Eight modules](#eight-modules)
+- [Nine modules](#nine-modules)
 - [Status](#status)
 
 ## Small until you need it
@@ -34,6 +35,14 @@ The panel opens with the list of its tools and nothing else. Choose one and its 
 ## The first page
 
 A flag for each kingdom with its players, the GM logo with the staff online, the state of the server and of its channels. Below, the last actions of the game masters: who, what, when and for whom, with the picture of the item or of the creature. Search it and turn the pages.
+
+**Rates of the kingdoms.** More experience, more items or more yang for one kingdom or for all of them. You write the percent, you choose for how long. What is active now is always in sight, and one click ends it.
+
+![Rates of the kingdoms](images/rates.jpg)
+
+**Announcements.** One line or the large board, for everybody or only for your map. See it on your own screen first, then send it. Save it with a name and the server repeats it, also when nobody of the staff is there.
+
+![Announcements](images/announcements.jpg)
 
 ## Create items
 
@@ -83,6 +92,14 @@ His equipment is shown on his own model in 3D. Go to him, bring him to you, writ
 
 ![Equipment of a player](images/player-info-equipment.jpg)
 
+**Sanctions.** Warning, chat block, account closed for some time or for ever. There is always a reason, the player reads it, and it stays in the history of the account with the name of who gave it. A mistake? One click takes it back.
+
+![Sanctions](images/sanctions.jpg)
+
+**Guild.** Values, land and members. Remove a member, change the leader, free the land.
+
+![Guild](images/guild.jpg)
+
 **Privacy first.** The messages of the players are **not saved** unless the owner of the server decides it. When they are, they are deleted after 30 days, only the highest role can read them, and every reading is written in the log. Passwords and e-mail addresses are never shown.
 
 ## Roles
@@ -97,6 +114,18 @@ The complete equipment for each class and level, for monsters and for duels, on 
 
 ![Sets](images/sets.jpg)
 
+## Watchdogs
+
+The server never sleeps. It watches yang, items, trades, private shops, luck, movement, fight, accounts and also the staff, looks for programs that play alone, and puts everything together in **one case for each account**: what happened, when, with whom, and where the yang came from.
+
+![Watchdogs](images/watchdogs.jpg)
+
+- **It never punishes.** It shows, a person decides, with a reason that stays.
+- **Potions are not cheats.** A player is compared with the speed he is allowed to have in that moment, with his potions, his bonuses and his mount.
+- **It learns from you.** A false alarm can be ignored from then on, only for that account and only for those rules.
+- **The staff too.** Gifts and favours of a game master are seen only by the highest role.
+- Every rule and every limit is in a text file.
+
 ## Safe by design
 
 - **The server decides everything.** Every action has its own permission. A changed client gets nothing.
@@ -104,7 +133,7 @@ The complete equipment for each class and level, for monsters and for duels, on 
 - **Players never load it.** The window is made only when the server says that this character can use it.
 - **Pictures in place of words.** Each button has an icon made for it, and tells what it does when you point at it.
 
-## Eight modules
+## Nine modules
 
 Take the base, and add only the pages you want.
 
@@ -118,12 +147,13 @@ Take the base, and add only the pages you want.
 | **Player info** | the base |
 | **Roles** | the base |
 | **Sets** | the base and our GM Commands |
+| **Watchdogs** | the base |
 
 English, Italian and German texts.
 
 ## Status
 
-Played on Windows, one channel, with up to two players. Not tested yet: more channels, FreeBSD and Linux.
+Played on Windows, one channel, with up to two players. Some rules of the Watchdogs were not seen at work in the game yet. Not tested yet: a server full of players, more channels, FreeBSD and Linux.
 
 > This page is a preview: it shows the system, it does not contain it.
 
