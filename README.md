@@ -8,7 +8,7 @@
 
 | Pages | Commands in the wiki | Languages | Restart to give a role |
 |:---:|:---:|:---:|:---:|
-| **9** | **177** | **3** | **none** |
+| **10** | **177** | **3** | **none** |
 
 ## Contents
 
@@ -22,8 +22,9 @@
 - [Roles](#roles)
 - [Sets](#sets)
 - [Watchdogs](#watchdogs)
+- [Attendance](#attendance)
 - [Safe by design](#safe-by-design)
-- [Nine modules](#nine-modules)
+- [Ten modules](#ten-modules)
 - [Status](#status)
 
 ## Small until you need it
@@ -126,6 +127,16 @@ The server never sleeps. It watches yang, items, trades, private shops, luck, mo
 - **The staff too.** Gifts and favours of a game master are seen only by the highest role.
 - Every rule and every limit is in a text file.
 
+## Attendance
+
+The calendar of the daily rewards, made with the mouse. Choose a day, choose an item from the list, write how many. One calendar for the whole year or one for each month and each group of levels, copied or saved with a name. A square can have three items: the player chooses. The gifts for who is new or comes back are made here too. The players see the change without a restart.
+
+![Attendance](images/attendance.jpg)
+
+Write the name of a player to read the days he played and the rewards he took, and to give back a day that is missing. The statistics say how far the accounts get in the month and how many come each day.
+
+![The statistics of the attendance](images/attendance-statistics.jpg)
+
 ## Safe by design
 
 - **The server decides everything.** Every action has its own permission. A changed client gets nothing.
@@ -133,7 +144,7 @@ The server never sleeps. It watches yang, items, trades, private shops, luck, mo
 - **Players never load it.** The window is made only when the server says that this character can use it.
 - **Pictures in place of words.** Each button has an icon made for it, and tells what it does when you point at it.
 
-## Nine modules
+## Ten modules
 
 Take the base, and add only the pages you want.
 
@@ -148,6 +159,7 @@ Take the base, and add only the pages you want.
 | **Roles** | the base |
 | **Sets** | the base and our GM Commands |
 | **Watchdogs** | the base |
+| **Attendance** | the base and SL Attendance |
 
 English, Italian and German texts.
 
