@@ -8,7 +8,7 @@
 
 | Pages | Commands in the wiki | Languages | Restart to give a role |
 |:---:|:---:|:---:|:---:|
-| **10** | **177** | **3** | **none** |
+| **11** | **177** | **3** | **none** |
 
 ## Contents
 
@@ -23,8 +23,9 @@
 - [Sets](#sets)
 - [Watchdogs](#watchdogs)
 - [Attendance](#attendance)
+- [Game options](#game-options)
 - [Safe by design](#safe-by-design)
-- [Ten modules](#ten-modules)
+- [Eleven modules](#eleven-modules)
 - [Status](#status)
 
 ## Small until you need it
@@ -137,6 +138,12 @@ Write the name of a player to read the days he played and the rewards he took, a
 
 ![The statistics of the attendance](images/attendance-statistics.jpg)
 
+## Game options
+
+For servers with our **SL Game Options**. The options of the players that the server knows, each with how many players changed it. Switch one off and it disappears from the window of everybody, with the players online. Switch it on again, and their choices are back.
+
+![The options of the players](images/game-options.jpg)
+
 ## Safe by design
 
 - **The server decides everything.** Every action has its own permission. A changed client gets nothing.
@@ -144,7 +151,7 @@ Write the name of a player to read the days he played and the rewards he took, a
 - **Players never load it.** The window is made only when the server says that this character can use it.
 - **Pictures in place of words.** Each button has an icon made for it, and tells what it does when you point at it.
 
-## Ten modules
+## Eleven modules
 
 Take the base, and add only the pages you want.
 
@@ -160,6 +167,7 @@ Take the base, and add only the pages you want.
 | **Sets** | the base and our GM Commands |
 | **Watchdogs** | the base |
 | **Attendance** | the base and SL Attendance |
+| **Game options** | the base and SL Game Options |
 
 English, Italian and German texts.
 
