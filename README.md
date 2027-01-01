@@ -8,7 +8,7 @@
 
 | Pages | Commands in the wiki | Languages | Restart to give a role |
 |:---:|:---:|:---:|:---:|
-| **11** | **177** | **3** | **none** |
+| **12** | **177** | **3** | **none** |
 
 ## Contents
 
@@ -24,8 +24,9 @@
 - [Watchdogs](#watchdogs)
 - [Attendance](#attendance)
 - [Game options](#game-options)
+- [Item shop](#item-shop)
 - [Safe by design](#safe-by-design)
-- [Eleven modules](#eleven-modules)
+- [Twelve modules](#twelve-modules)
 - [Status](#status)
 
 ## Small until you need it
@@ -144,6 +145,28 @@ For servers with our **SL Game Options**. Every piece of the window of the optio
 
 ![The options of the players](images/game-options.jpg)
 
+## Item shop
+
+For servers with our **SL Item Shop**. Categories and products are made in the game: choose the items, write the price, save, and the players see them at once. A product can be a bundle of twelve items, each with its time, stones and bonuses. A discount goes on one product, on a category or on the whole shop, for the hours you want.
+
+![A product of the shop](images/item-shop.jpg)
+
+**Flash offers.** A product at a special price for some minutes or hours, once or on the days of the week you choose, with a number of pieces and a limit for each account.
+
+![A flash offer](images/item-shop-flash.jpg)
+
+**Auctions.** Choose the items, the first price, the smallest raise, how long it lasts and how many seconds every offer adds. Then follow it live, offer by offer, and stop it with a reason: the coins go back to the player.
+
+![An auction](images/item-shop-auction.jpg)
+
+Write the name of a player to read his coins, his purchases and every movement with the balance after it. Coins are given or taken away only with a reason, and a purchase that nobody has taken yet can be refunded.
+
+![The purchases of a player](images/item-shop-player.jpg)
+
+And the numbers: today, 7 days, 30 days, and the most sold products.
+
+![What was sold](images/item-shop-statistics.jpg)
+
 ## Safe by design
 
 - **The server decides everything.** Every action has its own permission. A changed client gets nothing.
@@ -151,7 +174,7 @@ For servers with our **SL Game Options**. Every piece of the window of the optio
 - **Players never load it.** The window is made only when the server says that this character can use it.
 - **Pictures in place of words.** Each button has an icon made for it, and tells what it does when you point at it.
 
-## Eleven modules
+## Twelve modules
 
 Take the base, and add only the pages you want.
 
@@ -168,6 +191,7 @@ Take the base, and add only the pages you want.
 | **Watchdogs** | the base |
 | **Attendance** | the base and SL Attendance |
 | **Game options** | the base and SL Game Options |
+| **Item shop** | the base, Create items and SL Item Shop |
 
 English, Italian and German texts.
 
