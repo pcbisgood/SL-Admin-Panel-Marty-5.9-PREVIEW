@@ -140,7 +140,7 @@ Write the name of a player to read the days he played and the rewards he took, a
 
 ## Game options
 
-For servers with our **SL Game Options**. The options of the players that the server knows, each with how many players changed it. Switch one off and it disappears from the window of everybody, with the players online. Switch it on again, and their choices are back.
+For servers with our **SL Game Options**. Every piece of the window of the options has its switch: menu, weather, music, quick change of character. Switch one off and nobody has it any more, with the players online and without a restart. Switch it on again, and their choices are back. A second list has the single options that the server knows, each with how many players changed it.
 
 ![The options of the players](images/game-options.jpg)
 
